@@ -1,0 +1,17 @@
+/main
+/check_matrix
+*.o
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.env
+.env.*
+/smoke/
+/audit_results*/
+/extra_accuracy_new*/
+/extra_stability_new*/
+environment.txt
+*.zip
